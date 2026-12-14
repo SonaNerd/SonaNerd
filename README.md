@@ -1,6 +1,5 @@
+## 🐧 whoami
 
- 
-## > whoami
 I build AI systems, lead engineering teams, and enjoy understanding
 how things work under the hood.
 
