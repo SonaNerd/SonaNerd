@@ -3,7 +3,6 @@
 
 ### AI Engineering Lead | Machine Learning & Deep Learning
 
-
 I build AI systems, lead engineering teams, and enjoy understanding
 how things work under the hood.
 
@@ -17,8 +16,7 @@ how things work under the hood.
 - Model Optimization & Edge AI
 - Synthetic Data Generation
 
-## Tools I work with
-
+### 🧰 Toolbox
 - Languages: Python, C, C++
 - ML/DL: PyTorch, TensorFlow, OpenCV
 - LLMs: Qwen, Mistral, LLaMA, BERT
@@ -26,7 +24,7 @@ how things work under the hood.
 - Backend: FastAPI, Docker, Linux
 - Data: PostgreSQL, Qdrant, Redis, Elasticsearch
 
-## Philosophy
+### ⚡ Mindset
 
 LOOK , LISTEN and LEARN !
 
