@@ -1,4 +1,5 @@
 
+# Hi, I'm Hosna 
 
 ### AI Engineering Lead | Machine Learning & Deep Learning
 
@@ -6,42 +7,50 @@ I design and develop intelligent systems, lead AI engineering teams,
 and bridge the gap between applied research and real-world AI solutions.
 
 ## Areas of Expertise
+
 - AI Architecture & Technical Leadership
 - Multilingual RAG & Intelligent Agents
 - Natural Language Processing & LLMs
-- Computer Vision & 3D Vision
+-  Computer Vision & 3D Vision
 - Model Optimization & Edge AI
-
+- Synthetic Data Generation
 
 
 ## Tech Stack
 
-**Programming:**  
-`Python` `C` `C++`
+### Programming
 
-**Deep Learning:**  
-`PyTorch` `TensorFlow` `Vision Transformers`
+<img src="https://skillicons.dev/icons?i=python,c,cpp" />
 
-**LLMs & NLP:**  
-`Qwen` `Mistral` `LLaMA` `BERT` `LangChain` `Ollama` `RAGAS`
+### Machine Learning & Computer Vision
 
-**Computer Vision:**  
-`OpenCV` `YOLO` `OCR` `BlenderProc`
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,blender" />
 
-**Edge AI & Model Optimization:**  
-`TensorRT` `NVIDIA Jetson` `TensorFlow Lite` `PyTorch Mobile`
+`YOLO` `Vision Transformers` `OCR` `BlenderProc`
 
-**Backend & Infrastructure:**  
-`FastAPI` `Docker` `Linux` `VMware`
+### LLMs & Generative AI
 
-**Databases & Search:**  
-`PostgreSQL` `Qdrant` `Redis` `Valkey` `MongoDB` `Elasticsearch` `SQL Server` `SQLite`
-
-**Generative AI:**  
+`Qwen` `Mistral` `LLaMA` `BERT`
+`LangChain` `Ollama` `RAGAS`
 `ComfyUI` `FLUX`
 
-**Development:**  
-`Git`
+### Edge AI & Model Optimization
+
+`NVIDIA Jetson` `TensorRT`
+`TensorFlow Lite` `PyTorch Mobile`
+`Quantization`
+
+### Backend & Infrastructure
+
+<img src="https://skillicons.dev/icons?i=fastapi,docker,linux,git" />
+
+`VMware`
+
+### Databases & Search
+
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,sqlite,elasticsearch" />
+
+`Qdrant` `Valkey` `SQL Server`
 
 ## Engineering Philosophy
 
@@ -49,4 +58,6 @@ and bridge the gap between applied research and real-world AI solutions.
 
 ---
 
-[LinkedIn](https://www.linkedin.com/in/hosna-rohani-b85b9744)
+<a href="https://www.linkedin.com/in/hosna-rohani-b85b9744">
+  <img src="https://skillicons.dev/icons?i=linkedin" width="40" />
+</a>
