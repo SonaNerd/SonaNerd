@@ -1,14 +1,11 @@
 
-# Hi, I'm Hosna 
-
-### AI Engineering Lead | Machine Learning & Deep Learning
-
+ 
+## > whoami
 I build AI systems, lead engineering teams, and enjoy understanding
 how things work under the hood.
 
 
-## Areas of Expertise
-
+## 🧠 Expertise
 - AI Architecture & Technical Leadership
 - Multilingual RAG & Intelligent Agents
 - Natural Language Processing & LLMs
